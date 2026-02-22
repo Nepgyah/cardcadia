@@ -1,30 +1,16 @@
-# neutralinojs-react
-A simple React.js template for building Neutralinojs apps
+# Cardcadia - name pending
+Welcome to cardcadia, where anime worlds collide into a multiverse card game.
 
-## How to install
+## Technology
+Cardcadia is written using the react library with typescript and exported onto Neutralinojs
 
-Create a new Neutralinojs project with this template with the following command:
-
-```bash
-neu create myapp --template codezri/neutralinojs-react
-cd myapp
+## Commands
+To start the application
 ```
-
-## How to develop
-
-Start the React development server and Neutralinojs app:
-
-```bash
 neu run
 ```
 
-## How to bundle the app
-
-Trigger a new React build and create the application bundle with the following command:
-```bash
+To create a new build 
+```
 neu build
 ```
-
-## License
-
-[MIT](LICENSE)
